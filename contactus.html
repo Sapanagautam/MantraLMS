@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Mantra LMS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+           --primary-color: #1ab189;
+            --secondary-color: #196b9b;
+            --tertiary-color: #ffffff;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+          .text-primary {
+            color: var(--primary-color) !important;
+        }
+       
+        .map_location {
+            width: 100%;
+            height: 600px;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Contact Section -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Contact Info -->
+                <div class="col-lg-6">
+                    <h1 class="fw-bold mb-3">Get in <span class="text-primary">Touch</span></h1>
+                    
+                    <p class="text-muted mb-4">
+                        We'd love to hear from you! Whether you have questions, feedback, or need assistance, our team is here to help.
+                    </p>
+                    
+                    <form class="d-flex flex-column gap-3">
+                        <input class="form-control py-2" type="text" placeholder="Name" required />
+                        <input class="form-control py-2" type="email" placeholder="Email" required />
+                        <input class="form-control py-2" type="number" placeholder="Phone Number" required />
+                        <textarea class="form-control" rows="4" placeholder="Please share message"></textarea>
+                      
+                       <div class="d-flex align-items-center gap-2">
+  <label for="math_question" class="form-label  mb-0">What is 3 + 5?</label>
+  <input 
+    type="number" 
+    id="math_question" 
+    name="math_question" 
+    class="form-control w-auto" 
+    placeholder="Your answer" 
+    required 
+  />
+</div>
+
+
+                        <div>
+                            <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold border-0 text-white ">SEND</button>
+                        </div>
+                    </form>
+                    
+                    <!-- Contact Details -->
+                    <div class="row mt-4 g-3">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center gap-3">
+                          <i class="fa-solid fa-phone" style="color:  var(--secondary-color)"></i>
+                                <div>
+                                    <div class="text-uppercase fw-semibold small">PHONE</div>
+                                    <a href="tel:+9779827167978" class="text-primary text-decoration-none small">+ 977 9827167978</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="fa-solid fa-envelope" style="color: var(--secondary-color)"></i>
+                                <div>
+                                    <div class="text-uppercase fw-semibold small">EMAIL</div>
+                                    <a href="mailto:info@tukisoft.com.np" class="text-primary text-decoration-none small">info@tukisoft.com.np</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map -->
+                <div class="col-lg-6">
+                    <iframe
+                        class="map_location rounded"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1757.7489306278312!2d83.98475229914509!3d28.222564830042778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3995954564a40eed%3A0xae47b557b06831d3!2sTuki%20Soft%20Pvt.Ltd.!5e0!3m2!1sen!2snp!4v1717132286013!5m2!1sen!2snp"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
